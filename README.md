@@ -36,7 +36,6 @@ I have developed role-based application features, integrated REST APIs between J
 
 During my **Learning & Development internship at MWG**, I built an internal trainer profile application and used AI-assisted development while manually reviewing, testing, and correcting generated code.
 
-I'm currently seeking **Backend, Full-stack, or Software Engineering Internship opportunities** where I can strengthen my engineering fundamentals and contribute to real-world products.
 
 - **Education:** GPA 3.3/4.0 · Three academic excellence scholarships
 - **Interests:** Backend development, REST APIs, databases, full-stack applications, and applied AI
